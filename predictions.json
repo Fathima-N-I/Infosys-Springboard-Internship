@@ -1,0 +1,28 @@
+{
+    "Fathima": [
+        {
+            "Degree": "B.Sc",
+            "Specialization": "Biology",
+            "CGPA": 7.5,
+            "Prediction": "Biotech Associate"
+        },
+        {
+            "Degree": "MBA",
+            "Specialization": "Finance",
+            "CGPA": 9.1,
+            "Prediction": "AI Researcher"
+        },
+        {
+            "Degree": "B.Tech",
+            "Specialization": "Information Technology",
+            "CGPA": 7.5,
+            "Prediction": "Embedded Engineer"
+        },
+        {
+            "Degree": "B.Tech",
+            "Specialization": "Mechanical",
+            "CGPA": 8.5,
+            "Prediction": "Embedded Engineer"
+        }
+    ]
+}
