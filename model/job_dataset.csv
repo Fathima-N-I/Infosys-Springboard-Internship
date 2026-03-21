@@ -1,0 +1,106 @@
+Degree,Specialization,CGPA,JobRole
+B.Tech,Computer Science,8.5,Software Engineer
+B.Tech,Computer Science,8.7,Software Engineer
+B.Tech,Computer Science,7.9,Software Engineer
+B.Tech,Computer Science,8.2,Software Engineer
+B.Tech,Computer Science,8.4,Software Engineer
+B.Tech,Information Technology,7.9,Web Developer
+B.Tech,Information Technology,8.2,Web Developer
+B.Tech,Information Technology,7.5,Web Developer
+B.Tech,Information Technology,8.0,Web Developer
+B.Tech,Information Technology,8.3,Web Developer
+B.Tech,Electronics,7.5,Embedded Engineer
+B.Tech,Electronics,7.8,Embedded Engineer
+B.Tech,Electronics,8.1,Embedded Engineer
+B.Tech,Electronics,7.6,Embedded Engineer
+B.Tech,Electronics,8.0,Embedded Engineer
+B.Tech,Mechanical,7.2,Mechanical Engineer
+B.Tech,Mechanical,7.5,Mechanical Engineer
+B.Tech,Mechanical,7.8,Mechanical Engineer
+B.Tech,Mechanical,7.9,Mechanical Engineer
+B.Tech,Mechanical,8.1,Mechanical Engineer
+B.Tech,Civil,7.0,Civil Engineer
+B.Tech,Civil,7.3,Civil Engineer
+B.Tech,Civil,7.5,Civil Engineer
+B.Tech,Civil,7.8,Civil Engineer
+B.Tech,Civil,8.0,Civil Engineer
+B.Sc,Data Science,8.1,Data Analyst
+B.Sc,Data Science,8.3,Data Analyst
+B.Sc,Data Science,7.9,Data Analyst
+B.Sc,Data Science,8.0,Data Analyst
+B.Sc,Data Science,8.2,Data Analyst
+B.Sc,Mathematics,7.8,Statistician
+B.Sc,Mathematics,8.0,Statistician
+B.Sc,Mathematics,7.6,Statistician
+B.Sc,Mathematics,7.9,Statistician
+B.Sc,Mathematics,8.1,Statistician
+B.Sc,Physics,7.4,Research Assistant
+B.Sc,Physics,7.6,Research Assistant
+B.Sc,Physics,7.8,Research Assistant
+B.Sc,Physics,7.5,Research Assistant
+B.Sc,Physics,7.9,Research Assistant
+B.Sc,Chemistry,7.3,Laboratory Technician
+B.Sc,Chemistry,7.5,Laboratory Technician
+B.Sc,Chemistry,7.7,Laboratory Technician
+B.Sc,Chemistry,7.6,Laboratory Technician
+B.Sc,Chemistry,7.8,Laboratory Technician
+B.Sc,Biology,7.6,Biotech Associate
+B.Sc,Biology,7.8,Biotech Associate
+B.Sc,Biology,7.9,Biotech Associate
+B.Sc,Biology,8.0,Biotech Associate
+B.Sc,Biology,8.2,Biotech Associate
+MBA,Finance,8.2,Financial Analyst
+MBA,Finance,8.4,Financial Analyst
+MBA,Finance,7.9,Financial Analyst
+MBA,Finance,8.1,Financial Analyst
+MBA,Finance,8.3,Financial Analyst
+MBA,Marketing,8.0,Marketing Manager
+MBA,Marketing,8.2,Marketing Manager
+MBA,Marketing,7.8,Marketing Manager
+MBA,Marketing,7.9,Marketing Manager
+MBA,Marketing,8.1,Marketing Manager
+MBA,HR,7.7,HR Executive
+MBA,HR,7.9,HR Executive
+MBA,HR,8.0,HR Executive
+MBA,HR,7.8,HR Executive
+MBA,HR,8.1,HR Executive
+MBA,Operations,7.5,Operations Manager
+MBA,Operations,7.7,Operations Manager
+MBA,Operations,7.9,Operations Manager
+MBA,Operations,8.0,Operations Manager
+MBA,Operations,8.2,Operations Manager
+M.Tech,Computer Science,8.6,Machine Learning Engineer
+M.Tech,Computer Science,8.8,Machine Learning Engineer
+M.Tech,Computer Science,8.4,Machine Learning Engineer
+M.Tech,Computer Science,8.5,Machine Learning Engineer
+M.Tech,Computer Science,8.7,Machine Learning Engineer
+M.Tech,Information Security,8.4,Cybersecurity Analyst
+M.Tech,Information Security,8.6,Cybersecurity Analyst
+M.Tech,Information Security,8.2,Cybersecurity Analyst
+M.Tech,Information Security,8.3,Cybersecurity Analyst
+M.Tech,Information Security,8.5,Cybersecurity Analyst
+PhD,Computer Science,9.0,AI Researcher
+PhD,Computer Science,8.8,AI Researcher
+PhD,Computer Science,8.9,AI Researcher
+PhD,Computer Science,9.1,AI Researcher
+PhD,Computer Science,9.2,AI Researcher
+PhD,Physics,8.8,Research Scientist
+PhD,Physics,8.9,Research Scientist
+PhD,Physics,8.7,Research Scientist
+PhD,Physics,9.0,Research Scientist
+PhD,Physics,9.1,Research Scientist
+PhD,Mathematics,8.7,Professor
+PhD,Mathematics,8.8,Professor
+PhD,Mathematics,8.9,Professor
+PhD,Mathematics,9.0,Professor
+PhD,Mathematics,9.1,Professor
+PhD,Biology,8.6,Geneticist
+PhD,Biology,8.7,Geneticist
+PhD,Biology,8.8,Geneticist
+PhD,Biology,8.9,Geneticist
+PhD,Biology,9.0,Geneticist
+PhD,Chemistry,8.5,Chemical Analyst
+PhD,Chemistry,8.6,Chemical Analyst
+PhD,Chemistry,8.7,Chemical Analyst
+PhD,Chemistry,8.8,Chemical Analyst
+PhD,Chemistry,8.9,Chemical Analyst
